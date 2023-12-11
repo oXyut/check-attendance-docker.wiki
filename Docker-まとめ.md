@@ -15,7 +15,7 @@ DockerレジストリとはDockerイメージを一元管理するためのリ�
 今回のプロジェクトではVSCode で2つのDockerコンテナを構築している。
 
 ## Dockerコンテナの構築
-VSCodeは、プロジェクトルートにある Dockerfile を使用してDockerコンテナを構築する。今回はgit@github.com:oXyut/check-attendance-dockerからクローンしたディレクトリ(check-attendance-docker)にあるDockerfile を使用する。
+VSCodeは、プロジェクトルートにある Dockerfile を使用してDockerコンテナを構築する。今回は[https://github.com/oXyut/check-attendance-docker](https://github.com/oXyut/check-attendance-docker)からクローンしたディレクトリにあるDockerfile を使用する。
 コンテナが構築され、起動すると、VS Codeはそのコンテナ内でプロジェクトまたはフォルダを開く。これにより、ローカルマシンの設定や依存関係に影響されることなく、一貫した開発環境で作業できる。
 
 ## next_appコンテナ
